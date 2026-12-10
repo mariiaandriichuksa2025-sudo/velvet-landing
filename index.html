@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Velvet — More Than Just Live Music</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&display=swap" rel="stylesheet">
+
+  <!-- Фон першого екрана вантажимо якомога раніше -->
+  <link rel="preload" as="image" href="img/velvet-hero-bg.webp" type="image/webp">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ---------- Header ---------- -->
+
+  <header class="header">
+    <div class="container header__inner">
+
+      <a class="logo" href="#">Velvet</a>
+
+      <!-- Чекбокс + іконка бургера (меню працює без JavaScript) -->
+      <input type="checkbox" id="burger-toggle" class="burger-toggle" aria-label="Open menu">
+      <label for="burger-toggle" class="burger-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="header__nav">
+        <a href="#about">About Us</a>
+        <a href="#formats">Formats</a>
+        <a href="#repertoire">What We Play</a>
+        <a class="header__nav-contact" href="#booking">Contact Us</a>
+      </nav>
+
+      <a class="header__btn" href="#booking">Contact Us</a>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- ---------- Hero ---------- -->
+
+    <section class="hero">
+      <div class="container hero__inner">
+
+        <div class="hero__content">
+          <h1>Velvet</h1>
+          <p class="hero__subtitle">More Than Just Live Music</p>
+        </div>
+
+      </div>
+    </section>
+
+
+    
+
+    <div class="trumpet-block">
+
+    <!-- ---------- About ---------- -->
+
+    <section class="about" id="about">
+      <div class="container about__inner">
+
+        <p class="about__text">
+          We are a live event band creating the right atmosphere for every occasion.
+          From elegant background music to energetic dance sets,
+          we make every event feel unique and memorable.
+        </p>
+
+        <a class="about__btn" href="#formats">Discover More</a>
+
+      </div>
+    </section>
+
+
+    <!-- ---------- Formats ---------- -->
+
+    <section class="formats" id="formats">
+      <div class="container">
+
+        <h2 class="formats__title">Choose Your Perfect Format</h2>
+
+        <div class="format-cards">
+
+          <div class="format-card">
+            <img src="img/format-wedding.webp" alt="Wedding" width="260" height="222" loading="lazy" decoding="async">
+            <h3>Wedding</h3>
+          </div>
+
+          <div class="format-card">
+            <img src="img/format-corporate.webp" alt="Corporate Events" width="260" height="222" loading="lazy" decoding="async">
+            <h3>Corporate Events</h3>
+          </div>
+
+          <div class="format-card">
+            <img src="img/format-private-party.webp" alt="Private Party" width="260" height="222" loading="lazy" decoding="async">
+            <h3>Private Party</h3>
+          </div>
+
+          <div class="format-card">
+            <img src="img/format-open-air.webp" alt="Open-Air Events" width="260" height="222" loading="lazy" decoding="async">
+            <h3>Open-Air Events</h3>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    </div>
+
+
+    <!-- ---------- What We Play ---------- -->
+
+    <section class="repertoire" id="repertoire">
+      <div class="container repertoire__inner">
+
+        <div class="repertoire__gallery">
+          <img class="gallery__photo" src="img/gallery-band-stage.webp" alt="Band on stage" width="342" height="226" loading="lazy" decoding="async">
+          <img class="gallery__photo" src="img/gallery-guitar-sax.webp" alt="Guitar and saxophone" width="276" height="226" loading="lazy" decoding="async">
+          <img class="gallery__photo gallery__photo--wide" src="img/gallery-keyboard.webp" alt="Keyboard" width="429" height="238" loading="lazy" decoding="async">
+          <img class="gallery__photo" src="img/gallery-drums.webp" alt="Drummer" width="189" height="238" loading="lazy" decoding="async">
+        </div>
+
+        <div class="repertoire__content">
+          <h2>What We Play</h2>
+
+          <ul class="repertoire__list">
+            <li>Pop</li>
+            <li>Soul</li>
+            <li>Funk</li>
+            <li>Rock</li>
+            <li>Disco</li>
+            <li>Acoustic Covers</li>
+            <li>Dance Hits</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ---------- Секція з фоновим відео ---------- -->
+
+    <section class="live">
+      <video class="live__video"
+             src="video/velvet-live.mp4"
+             poster="img/velvet-live-poster.webp"
+             autoplay muted loop playsinline
+             preload="metadata"
+             aria-hidden="true"></video>
+
+      <div class="container live__inner">
+        <h2 class="live__title">Feel the Energy of Live Music</h2>
+        <p class="live__text">Light, sound and a full dance floor — this is how every Velvet show looks.</p>
+        <a class="live__btn" href="#booking">Book the Band</a>
+      </div>
+    </section>
+
+    <!-- ---------- Pricing ---------- -->
+    <!-- ---------- Plans (3 пакети) ---------- -->
+
+    <section class="plans" id="plans">
+      <div class="container">
+
+        <h2 class="plans__title">Choose Your Package</h2>
+
+        <div class="plans__grid">
+
+          <article class="plan">
+            <h3 class="plan__name">Acoustic Duo</h3>
+            <p class="plan__price"><span>from</span> 25 000 <span>₴</span></p>
+            <ul class="plan__list">
+              <li>2 musicians</li>
+              <li>2 hours of music</li>
+              <li>Acoustic covers and soft pop</li>
+              <li>Sound equipment included</li>
+            </ul>
+            <a class="btn btn--ghost plan__btn" href="#booking">Book Acoustic Duo</a>
+          </article>
+
+          <article class="plan plan--featured">
+            <span class="plan__badge">Most Popular</span>
+            <h3 class="plan__name">Full Band</h3>
+            <p class="plan__price"><span>from</span> 45 000 <span>₴</span></p>
+            <ul class="plan__list">
+              <li>6 musicians</li>
+              <li>4 hours of music</li>
+              <li>Pop, Soul, Funk, Rock, Disco</li>
+              <li>Sound and light included</li>
+            </ul>
+            <a class="btn btn--accent plan__btn" href="#booking">Book Full Band</a>
+          </article>
+
+          <article class="plan">
+            <h3 class="plan__name">Premium Show</h3>
+            <p class="plan__price"><span>from</span> 65 000 <span>₴</span></p>
+            <ul class="plan__list">
+              <li>6 musicians and a host</li>
+              <li>5 hours of music</li>
+              <li>Custom setlist for your event</li>
+              <li>Full stage, sound and light</li>
+            </ul>
+            <a class="btn btn--ghost plan__btn" href="#booking">Book Premium Show</a>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="pricing" id="pricing">
+      <div class="container">
+
+        <h2 class="pricing__title">Our Formats at a Glance</h2>
+
+        <div class="table-wrap">
+          <table class="price-table">
+            <caption>Approximate prices per event. The final cost depends on the date and venue.</caption>
+
+            <thead>
+              <tr>
+                <th scope="col">Format</th>
+                <th scope="col">Duration</th>
+                <th scope="col">Band size</th>
+                <th scope="col">Price</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+               <th scope="row">Wedding</th>
+                <td>4 hours</td>
+               <td>6 musicians</td>
+               <td>from 45 000 ₴</td>
+            </tr>
+
+             
+              <tr>
+                <th scope="row">Corporate Events</th>
+                <td>3 hours</td>
+                <td>5 musicians</td>
+                <td>from 38 000 ₴</td>
+              </tr>
+              <tr>
+                <th scope="row">Private Party</th>
+                <td>2 hours</td>
+                <td>4 musicians</td>
+                <td>from 25 000 ₴</td>
+              </tr>
+              <tr>
+                <th scope="row">Open-Air Events</th>
+                <td>3 hours</td>
+                <td>6 musicians</td>
+                <td>from 42 000 ₴</td>
+              </tr>
+            </tbody>
+
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ---------- Booking ---------- -->
+
+    <section class="booking" id="booking">
+      <div class="container booking__inner">
+
+        <div class="booking__content">
+          <h2>Let’s Make Your Event Sound Amazing</h2>
+          <p>
+            Tell us about your event, and we’ll help<br>
+            you choose the best performance format.
+          </p>
+        </div>
+
+               <form class="booking__form" action="https://formspree.io/f/xyejgkvz" method="post">
+
+          <!-- Тема листа (потрібно для кроку 5) -->
+          <input type="hidden" name="_subject" value="New booking request from Velvet website">
+
+          <!-- Пастка для спам-ботів: людина її не бачить -->
+          <input class="form__trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+
+          <!-- Група 1: дані про подію -->
+          <fieldset class="form__group">
+            <legend class="form__legend">Your details</legend>
+
+            <div class="form__field">
+              <label for="name">Your Name:</label>
+              <input type="text" id="name" name="name" placeholder="Olena" required>
+            </div>
+
+            <div class="form__field">
+              <label for="phone">Your Number:</label>
+              <input type="tel" id="phone" name="phone"
+                     placeholder="+380971234567"
+                     pattern="\+?[0-9]{10,13}"
+                     title="Enter the number in the format +380971234567"
+                     required>
+            </div>
+
+            <div class="form__field">
+              <label for="date">Event Date:</label>
+              <input type="date" id="date" name="date" required>
+            </div>
+
+            <div class="form__field">
+              <label for="format">Event Format:</label>
+              <select id="format" name="format">
+                <option value="">Not sure yet</option>
+                <option value="wedding">Wedding</option>
+                <option value="corporate">Corporate Events</option>
+                <option value="private">Private Party</option>
+                <option value="open-air">Open-Air Events</option>
+              </select>
+            </div>
+
+            <div class="form__field">
+              <label for="note">Comment:</label>
+              <textarea id="note" name="note" rows="4" maxlength="500"
+                        placeholder="Venue, number of guests, music wishes..."></textarea>
+            </div>
+          </fieldset>
+
+          <!-- Група 2: спосіб зв'язку (radio: однаковий name, різні id) -->
+          <fieldset class="form__group">
+            <legend class="form__legend">How should we contact you?</legend>
+
+            <div class="form__choices">
+              <div class="form__choice">
+                <input type="radio" id="contact-call" name="contact" value="call" checked>
+                <label for="contact-call">Call me</label>
+              </div>
+
+              <div class="form__choice">
+                <input type="radio" id="contact-chat" name="contact" value="chat">
+                <label for="contact-chat">Message me</label>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Згода на обробку даних -->
+          <div class="form__choice">
+            <input type="checkbox" id="agree" name="agree" required>
+            <label for="agree">I agree to the processing of my personal data</label>
+          </div>
+
+          <button class="booking__btn" type="submit">Book the Band</button>
+
+        </form>
+
+
+  <!-- ---------- Footer ---------- -->
+</form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+  <footer class="footer">
+    <div class="container footer__inner">
+
+      <div class="footer__top">
+
+        <div class="footer__column">
+          <h3>Get in touch</h3>
+          <p>velvetband@email.com</p>
+          <p>+3802737027</p>
+          <p>Lviv, Ukraine</p>
+        </div>
+
+        <div class="footer__column footer__socials">
+          <h3>Social media</h3>
+          <a href="#">instagram:</a>
+          <a href="#">tik tok:</a>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Velvet. All rights reserved.</p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- Закривати меню після кліку по пункту -->
+  <script>
+    document.querySelectorAll('.header__nav a').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('burger-toggle').checked = false;
+      });
+    });
+  </script>
+
+</body>
+
+</html>
