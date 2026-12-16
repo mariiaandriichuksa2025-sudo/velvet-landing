@@ -592,8 +592,8 @@ h2 {
   position: relative;                  /* точка відліку для позначки */
   flex: 1 1 300px;
 
-  display: flex;
-  flex-direction: column;
+  display:flex;
+  flex-direction:column;
 
   padding: var(--sp-4);
   background: var(--purple-dark);
@@ -1208,7 +1208,15 @@ h2 {
   animation: fade-up 0.4s ease-out 0.1s both;     /* з'являється трохи пізніше */
 }
 
+.logo {
+  transition: color 0.2s ease, transform 0.2s ease;
+  transform-origin: left center;       
+}
 
+.logo:hover {
+  color: var(--gold);
+  transform: scale(1.06);
+}
 /* 14.4 Повага до налаштувань: вимкнути рух, якщо людині він заважає */
 
 @media (prefers-reduced-motion: reduce) {
